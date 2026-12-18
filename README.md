@@ -21,3 +21,5 @@ Same playbook for your SaaS: the **AI durable execution layer** (Temporal for un
 - **Email:** [me@ahmedghait.com](mailto:me@ahmedghait.com)
 - **Website:** [ahmedghait.com](https://ahmedghait.com)
 - **LinkedIn:** [linkedin.com/in/neuodev](https://linkedin.com/in/neuodev)
+
+![](https://ahmedghait.com/api/visit/neuodev)
